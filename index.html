@@ -1048,8 +1048,7 @@ function result(){
   <div class="row2">
     <button class="ghost" id="share"><span class="e">📤</span> Поделиться результатом</button>
     <button class="ghost" id="again"><span class="e">🔁</span> Сыграть ещё раз</button>
-  </div>
-  <p class="src">Основано на рекомендациях CDC (Центры по контролю заболеваний США) и Американской академии медицины сна: в спальне должно быть темно, тихо и прохладно, без гаджетов и работы. Игра не является медицинской рекомендацией.</p>`;
+  </div>`;
   document.getElementById('again').onclick = start;
   const j = document.getElementById('join'); if (j) j.onclick = () => toast('Ссылка на вступление скоро появится 🙌');
   document.getElementById('share').onclick = () => {
@@ -1108,7 +1107,6 @@ function clubBlock(title, emoji, bridge, extra = ""){
     </ol>
     ${JOIN_URL ? `<a class="cta shine" href="${JOIN_URL}" target="_blank" rel="noopener">ХОЧУ В КЛУБ <span class="e" style="letter-spacing:0">🚀</span></a>`
                : `<button class="cta shine" id="join">ХОЧУ В КЛУБ <span class="e" style="letter-spacing:0">🚀</span></button>`}
-    <p class="note">Откроется Телеграм-бот: там подробно о клубе, стоимость и оплата</p>
   </div>`;
 }
 
